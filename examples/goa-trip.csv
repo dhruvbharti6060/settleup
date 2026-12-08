@@ -1,0 +1,7 @@
+date,description,paid_by,amount,split,type
+2026-12-01,Villa (3 nights),Asha,15000,all,
+2026-12-01,Scooter rental,Ravi,2400,Ravi;Meera,
+2026-12-02,Dinner at the beach shack,Meera,3600,all,
+2026-12-02,Groceries,Asha,1250.50,all,
+2026-12-03,Taxi to airport,Ravi,1800,Asha:2;Ravi:1;Meera:1,
+2026-12-04,Meera pays Asha back,Meera,2000,Asha,payment

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "settleup"
+version = "0.1.0"
+description = "Split shared expenses fairly and get the fewest payments to settle up. For roommates, trips, couples and groups. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["expenses", "split", "roommates", "trip", "settle-up", "personal-finance"]
+dependencies = []
+
+[project.scripts]
+settleup = "settleup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
